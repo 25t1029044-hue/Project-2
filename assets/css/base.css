@@ -1,0 +1,15 @@
+:root{
+    --color-one: #EE3E80;
+    --color-text: #4C5A77;
+    --font: 'Inria Serif', Serif  ;
+}
+
+body{
+    font-family: var(--font);
+}
+
+ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}

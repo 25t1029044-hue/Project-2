@@ -1,0 +1,102 @@
+/* Header */
+.header-main {
+    background-color: var(--color-one);
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 20px;
+}
+
+.inner-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px, 0;
+}
+
+.inner-logo a {
+    color: wheat;
+    font-size: 30px;
+    text-align: center;
+}
+
+.inner-logo span {
+    font-size: 25px;
+}
+
+.inner-menu ul{
+    display: flex;
+    color: wheat;
+    gap: 20px;
+    align-items: center;
+    font-size: 25px;
+}
+.inner-menu ul li a {
+    align-items: center;
+    gap: 8px;
+}
+
+/* --- Khối ô tìm kiếm tổng thể --- */
+.inner-search {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;    /* Nền trắng sạch sẽ */
+  border-radius: 20px;          /* Bo tròn mềm mại */
+  padding: 3px 4px 3px 12px;   /* Khoảng cách viền trong */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); /* Hiệu ứng bóng nhẹ */
+  transition: all 0.3s ease;
+}
+
+/* Hiệu ứng khi click/focus vào form tìm kiếm */
+.inner-search:focus-within {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  transform: translateY(-1px);
+}
+
+/* --- Ô nhập liệu (Input) --- */
+.inner-search input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #333;
+  width: 100px;                 /* Độ rộng ô tìm kiếm */
+}
+
+.inner-search input::placeholder {
+  color: #aaa;                  /* Màu chữ gợi ý mờ dịu */
+  font-style: italic;
+}
+
+/* --- Nút bấm Search (Button) --- */
+.inner-search button {
+  border: none;
+  outline: none;
+  background-color: var(--color-one, #e93b77); /* Lấy theo màu chủ đạo của bạn */
+  color: #fff8d6;                              /* Màu chữ vàng nhạt khớp tông Header */
+  padding: 6px 14px;
+  border-radius: 16px;                         /* Bo góc tròn cho nút */
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;                                    /* Khoảng cách giữa icon và chữ */
+  transition: background-color 0.2s ease;
+}
+
+/* Hiệu ứng rê chuột vào nút Search */
+.inner-search button:hover {
+  background-color: #d42d66;                   /* Mờ/đậm hơn 1 chút khi hover */
+}
+.inner-social ul{
+    display: flex;
+    gap: 8px;
+    font-size: 25px;
+    color: wheat;
+}
+/*End-Header */
